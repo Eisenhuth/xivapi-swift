@@ -1,2 +1,2 @@
 public let verifiedVersion = "7.58x1"
-public let verifiedSchema = "exdschema@2:rev:e773c41a90aed788cf4c1c48469fa85618ef01fb"
+public let verifiedSchema = "exdschema@2:rev:a1e24a0c72058353f30f23beb996792cdb926868"

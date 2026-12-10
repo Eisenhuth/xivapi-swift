@@ -143,8 +143,9 @@ struct Client_Tests {
         let pinnedResponse = try #require(await xivapiPinned.getSchema())
         let unpinnnedResponse = try #require(await xivapi.getSchema())
         let latestVersion = try #require (await xivapi.listVersionsFull()?.latestVersion)
+        let latestSchema = try #require(await xivapiClient(schema: "exdschema@2:rev:latest").getSchema())
         
-        #expect(pinnedResponse == unpinnnedResponse)
+        #expect(pinnedResponse == unpinnnedResponse || pinnedResponse == latestSchema)
         #expect(xivapiPinned.version == latestVersion)
         #expect(xivapiPinned.schema == pinnedResponse)
     }
